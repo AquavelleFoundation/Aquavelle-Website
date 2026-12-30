@@ -1,0 +1,217 @@
+@import "tailwindcss";
+@import "../styles/design-tokens.css";
+
+/* SPDX-License-Identifier: Apache-2.0
+ * Aquavelle Showcase — Frosted Aqua Glassmorphism
+ * Strict WCAG 2.1 AA/AAA Contrast across Dark Obsidian & Light Crystal Water
+ */
+
+@font-face {
+  font-family: "Inter";
+  src: url("/fonts/inter-v4.1/Inter-SemiBold.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root,
+[data-appearance="dark"] {
+  color-scheme: dark;
+  --showcase-canvas: #070b12;
+  --showcase-radial-a: rgba(86, 214, 236, 0.14);
+  --showcase-radial-b: rgba(10, 106, 196, 0.16);
+  --showcase-radial-c: rgba(52, 211, 153, 0.08);
+
+  --showcase-glass-nav: rgba(9, 14, 23, 0.84);
+  --showcase-glass-card: rgba(17, 25, 38, 0.72);
+  --showcase-glass-card-strong: rgba(21, 31, 48, 0.88);
+  --showcase-glass-border: rgba(255, 255, 255, 0.14);
+  --showcase-glass-border-strong: rgba(86, 214, 236, 0.42);
+
+  --showcase-text: #f4f7fb;
+  --showcase-text-secondary: #cbd5e1;
+  --showcase-text-muted: #94a3b8;
+
+  --showcase-accent: #56d6ec;
+  --showcase-accent-hover: #7ee3f4;
+  --showcase-accent-text: #67e0f5;
+  --showcase-on-accent: #041d29;
+  --showcase-accent-soft: rgba(86, 214, 236, 0.14);
+
+  --showcase-verified: #34d399;
+  --showcase-verified-soft: rgba(52, 211, 153, 0.14);
+  --showcase-focus: #7ee3f4;
+  --showcase-shadow: 0 20px 48px rgba(0, 0, 0, 0.42);
+}
+
+[data-appearance="light"] {
+  color-scheme: light;
+  --showcase-canvas: #f5f8fc;
+  --showcase-radial-a: rgba(10, 106, 196, 0.09);
+  --showcase-radial-b: rgba(14, 165, 233, 0.09);
+  --showcase-radial-c: rgba(4, 120, 87, 0.06);
+
+  --showcase-glass-nav: rgba(255, 255, 255, 0.84);
+  --showcase-glass-card: rgba(255, 255, 255, 0.82);
+  --showcase-glass-card-strong: rgba(255, 255, 255, 0.96);
+  --showcase-glass-border: rgba(15, 23, 42, 0.12);
+  --showcase-glass-border-strong: rgba(10, 106, 196, 0.36);
+
+  --showcase-text: #0f172a;
+  --showcase-text-secondary: #334155;
+  --showcase-text-muted: #475569;
+
+  --showcase-accent: #0a6ac4;
+  --showcase-accent-hover: #08559e;
+  --showcase-accent-text: #0759a8;
+  --showcase-on-accent: #ffffff;
+  --showcase-accent-soft: rgba(10, 106, 196, 0.1);
+
+  --showcase-verified: #047857;
+  --showcase-verified-soft: rgba(4, 120, 87, 0.1);
+  --showcase-focus: #0759a8;
+  --showcase-shadow: 0 18px 40px rgba(15, 23, 42, 0.09);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, system-ui, sans-serif;
+  background-color: var(--showcase-canvas);
+  background-image:
+    radial-gradient(circle at 14% 12%, var(--showcase-radial-a), transparent 44%),
+    radial-gradient(circle at 86% 18%, var(--showcase-radial-b), transparent 46%),
+    radial-gradient(circle at 74% 84%, var(--showcase-radial-c), transparent 44%);
+  color: var(--showcase-text);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 100;
+  background: var(--showcase-accent);
+  color: var(--showcase-on-accent);
+  font-weight: 700;
+  padding: 0.75rem 1.25rem;
+  border-radius: 0.5rem;
+}
+
+.skip-link:focus {
+  left: 1rem;
+  top: 1rem;
+}
+
+:focus-visible {
+  outline: 3px solid var(--showcase-focus);
+  outline-offset: 2px;
+}
+
+.aqua-header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: var(--showcase-glass-nav);
+  border-bottom: 1px solid var(--showcase-glass-border);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+}
+
+.aqua-card {
+  background: var(--showcase-glass-card);
+  border: 1px solid var(--showcase-glass-border);
+  border-radius: 1.25rem;
+  box-shadow: var(--showcase-shadow);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  transition: border-color 180ms ease, transform 180ms ease;
+}
+
+.aqua-card:hover {
+  border-color: var(--showcase-glass-border-strong);
+}
+
+.aqua-card-strong {
+  background: var(--showcase-glass-card-strong);
+  border: 1px solid var(--showcase-glass-border);
+  border-radius: 1.25rem;
+  box-shadow: var(--showcase-shadow);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+}
+
+.aqua-btn-primary,
+.aqua-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0.65rem 1.25rem;
+  border-radius: 9999px;
+  font-weight: 600;
+  font-size: 0.9375rem;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease;
+}
+
+.aqua-btn-primary {
+  background: var(--showcase-accent);
+  color: var(--showcase-on-accent);
+  border: 1px solid transparent;
+}
+
+.aqua-btn-primary:hover {
+  background: var(--showcase-accent-hover);
+}
+
+.aqua-btn-secondary {
+  background: var(--showcase-glass-card);
+  color: var(--showcase-text);
+  border: 1px solid var(--showcase-glass-border);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+.aqua-btn-secondary:hover {
+  border-color: var(--showcase-glass-border-strong);
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .aqua-header,
+  .aqua-card,
+  .aqua-card-strong,
+  .aqua-btn-secondary {
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    background: var(--aqua-solid-glass, var(--showcase-glass-card-strong));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

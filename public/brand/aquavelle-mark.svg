@@ -1,0 +1,68 @@
+<svg viewBox="57 272 1140 790" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Origami bird logo">
+  <defs>
+    <!-- LEFT wing dark: light at inner-top, dark toward wingtip -->
+    <linearGradient id="wingDarkL" gradientUnits="userSpaceOnUse" x1="360" y1="350" x2="95" y2="430">
+      <stop offset="0" stop-color="#0A6AC4"/>
+      <stop offset="1" stop-color="#013D88"/>
+    </linearGradient>
+    <linearGradient id="wingDarkR" gradientUnits="userSpaceOnUse" x1="894" y1="350" x2="1159" y2="430">
+      <stop offset="0" stop-color="#0A6AC4"/>
+      <stop offset="1" stop-color="#013D88"/>
+    </linearGradient>
+    <!-- wing cyan: bright highlight near top fold -->
+    <linearGradient id="cyanWL" gradientUnits="userSpaceOnUse" x1="455" y1="295" x2="345" y2="495">
+      <stop offset="0" stop-color="#67E2F1"/>
+      <stop offset="0.5" stop-color="#3DD0DF"/>
+      <stop offset="1" stop-color="#28C6DC"/>
+    </linearGradient>
+    <linearGradient id="cyanWR" gradientUnits="userSpaceOnUse" x1="799" y1="295" x2="909" y2="495">
+      <stop offset="0" stop-color="#67E2F1"/>
+      <stop offset="0.5" stop-color="#3DD0DF"/>
+      <stop offset="1" stop-color="#28C6DC"/>
+    </linearGradient>
+    <!-- center peak: bright azure -->
+    <linearGradient id="peak" gradientUnits="userSpaceOnUse" x1="627" y1="333" x2="627" y2="409">
+      <stop offset="0" stop-color="#0CADF6"/>
+      <stop offset="1" stop-color="#0596DC"/>
+    </linearGradient>
+    <!-- center cyan body: vertical, lighter mid -->
+    <linearGradient id="cyanC" gradientUnits="userSpaceOnUse" x1="627" y1="407" x2="627" y2="835">
+      <stop offset="0" stop-color="#28C7E5"/>
+      <stop offset="0.55" stop-color="#52D3DF"/>
+      <stop offset="1" stop-color="#48DCEC"/>
+    </linearGradient>
+    <!-- body side mid-blue -->
+    <linearGradient id="bodyL" gradientUnits="userSpaceOnUse" x1="430" y1="460" x2="545" y2="795">
+      <stop offset="0" stop-color="#0458A8"/>
+      <stop offset="1" stop-color="#023E82"/>
+    </linearGradient>
+    <linearGradient id="bodyR" gradientUnits="userSpaceOnUse" x1="824" y1="460" x2="709" y2="795">
+      <stop offset="0" stop-color="#0863BA"/>
+      <stop offset="1" stop-color="#02448C"/>
+    </linearGradient>
+    <!-- tail -->
+    <linearGradient id="tail" gradientUnits="userSpaceOnUse" x1="627" y1="800" x2="627" y2="1062">
+      <stop offset="0" stop-color="#034C9B"/>
+      <stop offset="1" stop-color="#013B7C"/>
+    </linearGradient>
+  </defs>
+
+  <!-- wings: dark outer -->
+  <polygon points="57,417 469,272 304,510" fill="url(#wingDarkL)"/>
+  <polygon points="1197,417 785,272 950,510" fill="url(#wingDarkR)"/>
+  <!-- wings: cyan inner -->
+  <polygon points="469,272 524,407 304,510" fill="url(#cyanWL)"/>
+  <polygon points="785,272 730,407 950,510" fill="url(#cyanWR)"/>
+
+  <!-- body sides -->
+  <polygon points="524,407 304,510 578,800 627,835" fill="url(#bodyL)"/>
+  <polygon points="730,407 950,510 676,800 627,835" fill="url(#bodyR)"/>
+
+  <!-- tail -->
+  <polygon points="578,800 627,835 676,800 627,1062" fill="url(#tail)"/>
+
+  <!-- center peak -->
+  <polygon points="627,333 524,407 730,407" fill="url(#peak)"/>
+  <!-- center cyan -->
+  <polygon points="524,407 730,407 627,835" fill="url(#cyanC)"/>
+</svg>

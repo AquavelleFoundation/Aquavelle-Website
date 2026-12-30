@@ -1,0 +1,8 @@
+SPDX-FileCopyrightText: Aquavelle contributors
+SPDX-FileCopyrightText: Innvt contributors
+SPDX-FileCopyrightText: 2026 Tapal Foundation contributors
+SPDX-License-Identifier: MPL-2.0 AND Apache-2.0
+Exact generated mirror of ../../../Shared/web/design/icons.generated.json; corresponding covered source and licence sidecar are public client inputs.
+The original Aquavelle outline geometry and product adapter remain MPL-2.0; Material Icons-derived filled geometry and the 24 added Tapal-derived neutral outlines retain Apache-2.0.
+Upstream source, licence and modification notices are retained in Dependencies/InnvtFramework/design/sources/material-icons/PROVENANCE.json, LICENSE.txt and NOTICE.md in the corresponding public source.
+Tapal extraction and modification notices in the corresponding public source: Dependencies/InnvtFramework/src/Innvt.Framework.Design/PROVENANCE.md and Dependencies/InnvtFramework/NOTICES/Tapal.txt.

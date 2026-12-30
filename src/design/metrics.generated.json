@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "sourceSha256": "8881447f4a4b8f8a10b053484e38ff852150ff94eb1992bd02fc9641b4574c96",
+  "numbers": {
+    "FontMicro": 11,
+    "FontCaption": 12,
+    "FontBodyDesktop": 14,
+    "FontBody": 15,
+    "FontSection": 18,
+    "FontHeading": 26,
+    "FontDisplay": 38,
+    "GapSmall": 8,
+    "GapMedium": 16,
+    "GapLarge": 24,
+    "MinTouchSize": 48,
+    "CompactBreakpoint": 600,
+    "ExpandedBreakpoint": 960,
+    "ContentMaxWidth": 1120,
+    "FormMaxWidth": 640,
+    "SidebarWidth": 192,
+    "WatchMinTouchCompact": 40,
+    "WatchContentPadding": 10,
+    "FoldableHingeGap": 24,
+    "SpatialWindowRadius": 32,
+    "SpatialOrnamentGap": 16,
+    "GlassBlurRadius": 24,
+    "CompactControlHeight": 36
+  },
+  "motionMilliseconds": {
+    "Fast": 140,
+    "Page": 220,
+    "Swim": 560
+  },
+  "frameworkSourceSha256": "75f6e6a4ae973c4622d500d299fe78c7809448becfc717072b198aa8029176dd",
+  "productSourceSha256": "bb9c4fac0270a6561bdb3ff615058ed8b7b0cc9c8cb5680e24e1e452b5f02c1c",
+  "engineSourceSha256": "9654c51fda2bd3f89df834e0b171b62755c5445006b830c116ec46c030b45c79"
+}

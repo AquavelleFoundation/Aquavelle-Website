@@ -1,0 +1,31 @@
+{
+  "task": "C981",
+  "status": "ACTUAL_PINNED_OFFICIAL_UNMODIFIED_STATIC_WEB_FONT_AND_LICENSE_RECEIVED_NOT_ADOPTED",
+  "utc": "2026-10-16T20:49:20.581766+00:00",
+  "repo": "rsms/inter",
+  "tag": "v4.1",
+  "commit": "e3a3d4c57d5ecc01453a575621882a384c1995a3",
+  "actualAcquisition": "Existing GitHub connector fetch_file at exact known commit; encodingbase64 for font and utf8 for license. No authentication/account change/install/native parser.",
+  "font": {
+    "encoding": "base64",
+    "sha": "fbae113d2855e22c06376495bd2dfe5f02411272",
+    "display_url": "https://github.com/rsms/inter/blob/e3a3d4c57d5ecc01453a575621882a384c1995a3/docs/font-files/Inter-SemiBold.woff2",
+    "display_title": "Inter-SemiBold.woff2",
+    "localFile": "Inter-SemiBold.woff2",
+    "bytes": 114812,
+    "sha256": "5cb7103e4e605989afebc03d989c79201e54b21b5183db33981f70db9178a301",
+    "rawWoff2Header": "wOF2, byte length matches; other metadata/font version/glyph/native rendering not parsed"
+  },
+  "license": {
+    "encoding": "utf-8",
+    "sha": "9b2ca37b3ffc77391d8b2ebef4a974ef32bf46ea",
+    "display_url": "https://github.com/rsms/inter/blob/e3a3d4c57d5ecc01453a575621882a384c1995a3/LICENSE.txt",
+    "display_title": "LICENSE.txt"
+  },
+  "licenseLocalFile": "OFL.txt",
+  "licenseBytes": 4380,
+  "licenseSha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+  "exactBodyIdentity": "Both actual binary/text bodies matched their returned Git blob SHA1 with actual Git blob header, as well as independently calculated SHA256. No conversion/subsetting/renaming/native parser.",
+  "nominalUse": "Aqua first Website Atlas H1 source path only, Inter SemiBold600/42px/118% with existing compactclamp; exact accepted actual Figma same-named face version/metrics/rendering not presumed. Shared Body400 and KRoboto/Noto/AvaJBM/locale font owner remain separate.",
+  "distribution": "Keep unmodifiedfont under OFL1.1 with exact copyright/license available in each font-bearing distribution; product original owns source integration/locale precedence/source review/rendered checks. This is source input, no public Framework package addition/native installation or Website edit."
+}

@@ -1,0 +1,171 @@
+{
+  "sourceSha256": "6801f3af7c8958686666f08973b20b2c9907831c414d4a7eacae823b7be86782",
+  "schemaVersion": 1,
+  "target": "website",
+  "languageTag": "en",
+  "messages": {
+    "home": "Home",
+    "community": "Community",
+    "create": "Create",
+    "privateDraftsHeading": "Private drafts",
+    "privateDraftsEmpty": "No saved drafts on this page. Start with the form below.",
+    "reference.title": "Reference title",
+    "reference.url": "Reference URL",
+    "reference.author": "Author",
+    "reference.license": "Source licence or permission",
+    "reference.identifier": "Reference identifier",
+    "reference.version": "Reference version",
+    "reference.rightsUrl": "Rights or permission URL",
+    "reference.publicationDate": "Publication date",
+    "reference.correctionStatus": "Correction status",
+    "reference.sourceLanguage": "Source language tag",
+    "explore": "Explore",
+    "profile": "Profile",
+    "showcase": "Bloom",
+    "market": "Market",
+    "marketEnquiries": "Your enquiry conversations",
+    "marketSent": "Sent · delivery pending",
+    "marketDeliveredToApp": "Delivered to app",
+    "marketDeliveryExplanation": "App delivery confirms receipt by the recipient’s app; it does not mean a person has read this message.",
+    "marketDeliveryUnconfirmed": "Delivery confirmation is unavailable. No delivery is assumed.",
+    "marketRetryDelivery": "Retry delivery confirmation",
+    "marketMoreEnquiries": "More enquiries",
+    "havenMoreEnquiries": "More host enquiries",
+    "nature": "Haven",
+    "knowledge": "Atlas",
+    "companion": "Ask Aquavelle",
+    "appearance": "Appearance",
+    "language": "Language",
+    "search": "Search",
+    "account": "Connected account",
+    "localPreview": "Local preview",
+    "category.supplies": "Supplies",
+    "category.equipment": "Equipment",
+    "category.feed": "Feed",
+    "category.plants": "Plants",
+    "category.fish": "Fish",
+    "category.invertebrates": "Invertebrates",
+    "category.services": "Services",
+    "category.seeds": "Seeds",
+    "category.produce": "Produce",
+    "category.living-stock": "Living farm stock",
+    "category.regulated-inputs": "Regulated inputs",
+    "availability.available": "Available",
+    "availability.limited": "Limited availability",
+    "availability.unavailable": "Unavailable",
+    "experience.nature-place": "Nature place",
+    "experience.nature-stay": "Nature stay",
+    "experience.nature-experience": "Nature experience",
+    "criterion.animal-welfare": "Animal welfare",
+    "criterion.conservation": "Conservation",
+    "criterion.community-benefit": "Community benefit",
+    "criterion.environment": "Environment",
+    "criterion.visitor-safety": "Visitor safety",
+    "criterion.accessibility": "Accessibility",
+    "criterion.permissions": "Local permissions",
+    "unsupportedChoice": "Unsupported saved value — choose an accepted option",
+    "draftNoticeDetails": "More about keeping this text",
+    "draftHiddenCritical": "Draft text is hidden. Unsaved text stays in memory while this Website is open. Retry can recover it only after the same account, profile and permissions are verified.",
+    "draftHiddenDetails": "A different verified account or profile cannot inherit this text. Your separate browser preview stays independent.",
+    "draftDepartureCritical": "Latest text may not be saved. Stay to save, reconcile or copy it before leaving.",
+    "draftDiscardConsequence": "Discard clears only unconfirmed live edits. Cached copies and issued writes may remain.",
+    "draftDepartureDetails": "Discard does not send content, delete remote copies or undo an action. Stay returns to the current text without saving or changing the chosen account or profile.",
+    "draftUnconfirmedCritical": "Current text stays in this profile while this Website is open. Its latest private-cache version is unconfirmed. Save or reconcile before leaving.",
+    "draftUnconfirmedDetails": "Review your text before switching profiles, changing accounts, signing out or closing this page. Caching changes does not save or publish the draft.",
+    "draftCacheConsequence": "Reload keeps this form unchanged. Restore replaces this view’s text. Keep replaces the private cached copy. Saving the draft is separate.",
+    "draftCacheDetails": "Restore applies cached fields and their related form details. Choosing this view’s text reloads the cache before replacing it. Caching changes does not save or publish the draft.",
+    "draftSourceCacheConsequence": "Reload keeps this form unchanged. Restore brings back cached text for comparison. Choosing text for the current source replaces the private cached copy. Saving is separate.",
+    "enquiryOpenCurrentListing": "Open current listing",
+    "enquiryOpenCurrentPlace": "Open current place",
+    "enquiryCloseCurrentDetails": "Close details",
+    "enquiryCurrentListing": "Current listing",
+    "enquiryCurrentPlace": "Current place",
+    "enquiryCurrentVersion": "Current version",
+    "enquiryOriginalVersionUnavailable": "This shows the current details. The version at the time of this enquiry isn’t available here.",
+    "enquiryCurrentUnavailable": "These details are unavailable for this profile. Your enquiry and reply text stay here.",
+    "enquiryCurrentFailed": "We could not load these details. Your enquiry and reply text stay here.",
+    "enquiryCurrentLoading": "Loading current details…",
+    "enquiryCurrentRetry": "Try again",
+    "enquiryCurrentAccess": "Opening these details does not give permission to reply or share them.",
+    "liveRefreshConnected": "Live refresh connected.",
+    "liveRefreshEnded": "Live refresh ended. Reload notifications or reconnect.",
+    "liveRefreshFailureSupport": "Saved notifications remain available.",
+    "liveRefreshPaused": "Live refresh paused.",
+    "liveRefreshPreparing": "Preparing live refresh…",
+    "liveRefreshHidden": "Live refresh waits while this page is hidden.",
+    "liveRefreshContextChanged": "Live refresh is waiting for your current profile.",
+    "liveRefreshDraining": "Waiting for the previous live refresh to finish…",
+    "liveRefreshConnecting": "Connecting live refresh…",
+    "liveRefreshResume": "Resume live refresh",
+    "liveRefreshPause": "Pause live refresh",
+    "liveRefreshReconnect": "Reconnect",
+    "serverDeclarationsHeading": "Selected server declarations",
+    "serverDeclarationsBoundary": "This checks public routing configuration at the reviewed API. It does not test health, permissions, account membership, AI eligibility or feature availability. Local preview remains independent; self-hosting is not federation.",
+    "serverDeclarationsCheck": "Check server declarations",
+    "serverDeclarationsCancel": "Cancel declaration check",
+    "serverDeclarationsIdle": "Not checked. Each area remains unknown until a deliberate read.",
+    "serverDeclarationsChecking": "Reading declarations from the reviewed API…",
+    "serverDeclarationsReceived": "Server declarations received. Routing configuration does not prove that any service or operation is available.",
+    "serverDeclarationsUnknown": "This server does not publish readable declarations. Feature support remains unknown.",
+    "serverDeclarationsUnsupported": "This declaration format is unsupported. Feature support remains unknown.",
+    "serverDeclarationsUnavailable": "Server declarations could not be checked. No area is declared unsupported from a failed request.",
+    "serverDeclarationsCancelled": "Declaration check cancelled. No support or availability is assumed.",
+    "serverDeclarationConfigured": "Routing declared configured; availability and permissions not checked.",
+    "serverDeclarationDisabled": "Disabled in the server declaration; this is not an access decision.",
+    "serverDeclarationUnknown": "Not declared configured. Support and availability remain unknown.",
+    "serverDeclarationsStopping": "Stopping the declaration check. No support or availability is assumed.",
+    "eligibility.pending-review": "Awaiting eligibility review",
+    "eligibility.review-required": "Eligibility review required",
+    "eligibility.evidence-required": "Evidence required",
+    "eligibility.approved": "Eligibility approved",
+    "eligibility.prohibited": "Listing prohibited",
+    "eligibility.rejected": "Eligibility rejected",
+    "eligibility.restricted": "Listing restricted",
+    "curation.pending-review": "Awaiting curation review",
+    "curation.approved": "Curation approved",
+    "curation.rejected": "Curation rejected",
+    "curation.restricted": "Curation restricted",
+    "havenEnquiryStatus.available": "Message available"
+  },
+  "plurals": {
+    "publicationCount": {
+      "forms": {
+        "one": "{count} publication on this page",
+        "other": "{count} publications on this page"
+      }
+    },
+    "profileCount": {
+      "forms": {
+        "one": "{count} profile on this page",
+        "other": "{count} profiles on this page"
+      }
+    },
+    "draftCount": {
+      "forms": {
+        "one": "{count} connected draft on this page",
+        "other": "{count} connected drafts on this page"
+      }
+    },
+    "packCount": {
+      "forms": {
+        "one": "{count} local pack registered for this session",
+        "other": "{count} local packs registered for this session"
+      }
+    }
+  },
+  "pluralRules": [
+    {
+      "category": "one",
+      "anyOf": [
+        [
+          {
+            "modulo": 0,
+            "minimum": 1,
+            "maximum": 1,
+            "negate": false
+          }
+        ]
+      ]
+    }
+  ]
+}

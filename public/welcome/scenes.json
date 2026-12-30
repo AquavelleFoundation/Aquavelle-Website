@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "createdOn": "2026-10-04",
+  "generator": "Built-in image_gen.imagegen",
+  "license": "MPL-2.0",
+  "source": "Original AI-assisted artwork generated for Aquavelle; human commissioning and agent visual inspection. Not field photography or species identification evidence.",
+  "scenes": [
+    {
+      "id": "water-garden",
+      "file": "water-garden.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2366110,
+      "sha256": "5d07dfe7ddbfc492df48a8393ea9ad42ff68f07dd63e7ee24c83ceceb91d74f2"
+    },
+    {
+      "id": "wetland",
+      "file": "wetland.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2808733,
+      "sha256": "f945a19d789481793948144269a055d380a634bccb00b772f71e3098be4f1baa"
+    },
+    {
+      "id": "forest-stream",
+      "file": "forest-stream.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 3026629,
+      "sha256": "6c114dba90e7467862828bffa8ff21fee553f6f1c10c74a2a9ea96bbf2f1ec62"
+    },
+    {
+      "id": "urban-garden",
+      "file": "urban-garden.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 2942086,
+      "sha256": "60bd566cf1e371c4a979fd618068d93e7cdd8084043cdf9f5787dd6c7d848ebd"
+    },
+    {
+      "id": "mangrove",
+      "file": "mangrove.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2773385,
+      "sha256": "4e87dccf3979b8d3ddff666957988537cb0c2f8ed52141bec607abc986f0dc7f"
+    },
+    {
+      "id": "marine",
+      "file": "marine.png",
+      "width": 1536,
+      "height": 1024,
+      "bytes": 3308388,
+      "sha256": "149006440184bd68978322774d01772dcd5bbcfb4ffceb25272e5d1c16465187"
+    }
+  ]
+}
